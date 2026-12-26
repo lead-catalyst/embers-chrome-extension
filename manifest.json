@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Embers Companion - LinkedIn Signal & Lead Tracker",
+  "short_name": "Embers",
+  "version": "1.0.0",
+  "description": "Zero-cookie LinkedIn companion for Embers. Watch any profile in 1 click or audit ICP buyers on any public LinkedIn post.",
+  "homepage_url": "https://useembers.com/?utm_source=chrome_extension&utm_medium=extension&utm_campaign=homepage",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Embers Companion",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.useembers.com/*"
+  ]
+}
