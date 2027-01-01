@@ -1,15 +1,18 @@
 # Embers Companion (Chrome Extension)
 
-Optional, zero-cookie, read-only Chrome extension for [Embers](https://useembers.com/?utm_source=github&utm_medium=readme&utm_campaign=chrome_extension).
+No Chrome extension required to find leads -- optional read-only Companion for [Embers](https://useembers.com/?utm_source=github&utm_medium=readme&utm_campaign=chrome_extension).
+
+Embers runs in the cloud as an all-in-one LinkedIn signal-to-meeting workspace: LinkedIn Buying Signals, 1,000 to 10,000 verified ICP emails/mo (only ICP buyers enriched, already-found emails free), LinkedIn Outreach, Commenting, Warm Email, and an official remote MCP server (42 OAuth 2.1 tools). Start with a 7-day free trial, no card, no LinkedIn login to scan.
 
 ## Safety First (Zero LinkedIn Risk)
 
-Embers never requires a Chrome extension. **Embers Companion** is strictly a convenience toolbar button with minimal permissions:
+Embers never requires a Chrome extension. **Embers Companion** is strictly an optional, read-only toolbar button with minimal permissions:
 
 - **Zero LinkedIn cookies:** Never reads `li_at` or any browser cookie (`credentials: "omit"` on every API call).
 - **Zero DOM scraping:** No content scripts are injected into LinkedIn or any other webpage.
 - **Zero browser automation:** Never clicks, scrolls, messages, or acts inside your LinkedIn session.
 - **Minimal permissions:** Uses `activeTab` (reads the current tab's public URL only when you click the toolbar icon), `storage` (stores your optional Embers Workspace API key locally in Chrome), and `host_permissions` limited strictly to `https://api.useembers.com/*`.
+- **No background service worker and no remote code execution.**
 
 ## What It Does
 
@@ -35,14 +38,14 @@ npm run build
 ### Load Unpacked in Chrome
 
 1. Open `chrome://extensions` and enable **Developer mode**.
-2. Click **Load unpacked** and select this repository folder.
+2. Click **Load unpacked** and select this repository folder (or download `embers-companion-v1.0.0.zip` from GitHub Releases once published).
 3. Visit any public LinkedIn profile or post and click the **Embers** toolbar icon.
 
 To enable 1-click Watchlist adds, open **Settings > Developers > API keys** in Embers (`https://app.useembers.com/developer/api-keys`), create a **Read and write** workspace API key, and paste it in the extension's **Connect** panel.
 
 ## Chrome Web Store Publishing
 
-See [docs/CHROME_WEB_STORE.md](docs/CHROME_WEB_STORE.md) for the store listing copy, permission justifications, and privacy disclosures, and [PRIVACY.md](PRIVACY.md) for the extension privacy policy.
+See [docs/CHROME_WEB_STORE.md](docs/CHROME_WEB_STORE.md) for the paste-ready store listing copy, permission justifications, privacy disclosures, and 2-minute upload checklist, and [PRIVACY.md](PRIVACY.md) for the extension privacy policy.
 
 ## License
 
